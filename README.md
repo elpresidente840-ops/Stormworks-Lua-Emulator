@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="unknown_2026 12 13-18 43_1" src="https://github.com/user-attachments/assets/b3ccc8f9-4e14-409a-9dab-278f1936967a" />
 # Stormworks Lua Emulator
 
 **Stormworks Lua Emulator** is a standalone environment for writing, editing, and testing Lua scripts for the game Stormworks: Build and Rescue.
